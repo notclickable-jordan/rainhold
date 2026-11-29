@@ -4,6 +4,8 @@ services:
         container_name: podcastdn
         env_file:
             - .env
+        environment:
+            HOSTNAME: 0.0.0.0
         depends_on:
             db:
                 condition: service_healthy
